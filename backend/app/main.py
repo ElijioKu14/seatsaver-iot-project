@@ -98,6 +98,7 @@ async def lifespan(app: FastAPI):
         t.cancel()
     if find:
         find.stop()
+    await run_in_threadpool(relay.shutdown)
 
 
 app = FastAPI(title="SeatSaver API", version="0.1.0", lifespan=lifespan)
