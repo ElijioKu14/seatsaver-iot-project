@@ -1,0 +1,145 @@
+{
+  "_comment": "DEMO layout (4 made-up tables) used only by `start_all.bat fake` (no board). The real room's layout is test-room/zones.json, written by Room setup.",
+  "frame": {
+    "width": 1920,
+    "height": 1080
+  },
+  "device_id": "cam-01",
+  "tables": [
+    {
+      "id": "T1",
+      "name": "Window 1",
+      "seats": 2,
+      "features": [
+        "window",
+        "outlet"
+      ],
+      "map": {
+        "x": 8,
+        "y": 10,
+        "w": 38,
+        "h": 30
+      },
+      "zone": [
+        [
+          60,
+          80
+        ],
+        [
+          900,
+          80
+        ],
+        [
+          900,
+          520
+        ],
+        [
+          60,
+          520
+        ]
+      ],
+      "calibrate": true
+    },
+    {
+      "id": "T2",
+      "name": "Window 2",
+      "seats": 2,
+      "features": [
+        "window"
+      ],
+      "map": {
+        "x": 54,
+        "y": 10,
+        "w": 38,
+        "h": 30
+      },
+      "zone": [
+        [
+          1020,
+          80
+        ],
+        [
+          1860,
+          80
+        ],
+        [
+          1860,
+          520
+        ],
+        [
+          1020,
+          520
+        ]
+      ],
+      "calibrate": true
+    },
+    {
+      "id": "T3",
+      "name": "Quiet corner",
+      "seats": 4,
+      "features": [
+        "quiet",
+        "outlet"
+      ],
+      "map": {
+        "x": 8,
+        "y": 56,
+        "w": 38,
+        "h": 34
+      },
+      "zone": [
+        [
+          60,
+          560
+        ],
+        [
+          900,
+          560
+        ],
+        [
+          900,
+          1040
+        ],
+        [
+          60,
+          1040
+        ]
+      ],
+      "calibrate": true
+    },
+    {
+      "id": "T4",
+      "name": "Group table",
+      "seats": 4,
+      "features": [
+        "group"
+      ],
+      "map": {
+        "x": 54,
+        "y": 56,
+        "w": 38,
+        "h": 34
+      },
+      "zone": [
+        [
+          1020,
+          560
+        ],
+        [
+          1860,
+          560
+        ],
+        [
+          1860,
+          1040
+        ],
+        [
+          1020,
+          1040
+        ]
+      ],
+      "calibrate": true
+    }
+  ],
+  "version": 1
+}

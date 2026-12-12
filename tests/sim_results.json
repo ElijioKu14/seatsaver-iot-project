@@ -1,0 +1,12 @@
+{
+  "runs_per_scenario": 100,
+  "scenarios": [
+    {"name": "normal_stay_then_leave", "miss_rate": 0.15, "state_accuracy": 1.000, "wrong_releases": 0, "false_occupied": 0, "missed_releases": 0, "mean_s_leave_to_away": 29.7, "mean_s_leave_to_release": 329.7},
+    {"name": "restroom_break_within_grace", "miss_rate": 0.15, "state_accuracy": 0.999, "wrong_releases": 0, "false_occupied": 0, "missed_releases": 0, "mean_s_leave_to_away": 29.8, "mean_s_leave_to_release": -1.0},
+    {"name": "bag_left_nobody_returns", "miss_rate": 0.15, "state_accuracy": 0.999, "wrong_releases": 0, "false_occupied": 0, "missed_releases": 0, "mean_s_leave_to_away": 29.8, "mean_s_leave_to_release": 629.9},
+    {"name": "seat_saved_with_bag_only", "miss_rate": 0.15, "state_accuracy": 0.985, "wrong_releases": 0, "false_occupied": 0, "missed_releases": 0, "mean_s_leave_to_away": -1.0, "mean_s_leave_to_release": -1.0},
+    {"name": "group_of_3", "miss_rate": 0.15, "state_accuracy": 1.000, "wrong_releases": 0, "false_occupied": 0, "missed_releases": 0, "mean_s_leave_to_away": 29.9, "mean_s_leave_to_release": 329.9},
+    {"name": "lights_dimmed_more_misses", "miss_rate": 0.45, "state_accuracy": 0.999, "wrong_releases": 0, "false_occupied": 0, "missed_releases": 0, "mean_s_leave_to_away": 29.6, "mean_s_leave_to_release": -1.0},
+    {"name": "noisy_false_detections", "miss_rate": 0.15, "state_accuracy": 0.983, "wrong_releases": 0, "false_occupied": 0, "missed_releases": 0, "mean_s_leave_to_away": 41.3, "mean_s_leave_to_release": 341.3}
+  ]
+}

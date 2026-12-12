@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#2b1d14">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>SeatSaver</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <a href="#/" class="brand"><img src="icon.svg" alt="" width="26" height="26"> SeatSaver</a>
+    <span id="live" class="live" title="Live updates">● live</span>
+  </header>
+
+  <main id="view" aria-live="polite"></main>
+
+  <nav class="tabs">
+    <a href="#/" data-tab="map">Seats</a>
+    <a href="#/book" data-tab="book">Book</a>
+    <a href="#/session" data-tab="session">My table</a>
+    <a href="#/me" data-tab="me">Points</a>
+  </nav>
+
+  <div id="toasts" class="toasts"></div>
+  <script src="app.js"></script>
+</body>
+</html>

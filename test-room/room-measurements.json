@@ -1,0 +1,56 @@
+{
+  "_comment": "EXAMPLE VALUES — replace with the real test room (all in cm) and run: python scripts/plan_room.py. Origin = left corner of the camera wall; x to the right, y away from the camera wall.",
+  "measured": false,
+  "room": {
+    "width": 600,
+    "depth": 620,
+    "ceiling": 280
+  },
+  "camera_wall": "front",
+  "tables": [
+    {
+      "id": "T1",
+      "name": "Window 1",
+      "x": 150,
+      "y": 250,
+      "w": 90,
+      "d": 70,
+      "seats": 2
+    },
+    {
+      "id": "T2",
+      "name": "Window 2",
+      "x": 360,
+      "y": 250,
+      "w": 90,
+      "d": 70,
+      "seats": 2
+    },
+    {
+      "id": "T3",
+      "name": "Quiet corner",
+      "x": 120,
+      "y": 420,
+      "w": 140,
+      "d": 80,
+      "seats": 4
+    },
+    {
+      "id": "T4",
+      "name": "Group table",
+      "x": 340,
+      "y": 420,
+      "w": 140,
+      "d": 80,
+      "seats": 4
+    }
+  ],
+  "camera": {
+    "hfov_deg": 130,
+    "aspect": [
+      16,
+      9
+    ],
+    "max_height": 250
+  }
+}

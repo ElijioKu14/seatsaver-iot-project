@@ -1,0 +1,43 @@
+{
+  "_comment": "Room layout. Written by the staff view's Room setup (scan + review). Zones are camera-picture pixels in a 1920x1080 frame. The board downloads changes by itself (version).",
+  "version": 4,
+  "source": "room-scan",
+  "saved_at": "2026-11-21T13:53:07",
+  "frame": {
+    "width": 1920,
+    "height": 1080
+  },
+  "device_id": "cam-01",
+  "tables": [
+    {
+      "id": "T1",
+      "name": "Table 1",
+      "seats": 4,
+      "features": [],
+      "map": {
+        "x": 31.0,
+        "y": 33.0,
+        "w": 38.0,
+        "h": 30.0
+      },
+      "zone": [
+        [
+          745,
+          422
+        ],
+        [
+          1315,
+          422
+        ],
+        [
+          1315,
+          825
+        ],
+        [
+          745,
+          825
+        ]
+      ]
+    }
+  ]
+}

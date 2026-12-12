@@ -1,0 +1,25 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+
+# Local data and secrets (never committed)
+.env
+.env.*
+!.env.example
+backend/data/
+device/seatsaver_cam/secrets.h
+device/seatsaver_cam/camera.txt
+device/build/
+
+# Generated on each machine
+test-room/qr/
+test-room/zones-backup-*.json
+tests/logs/
+tests/rehearsal/out/
+device/tests/t
+device/tests/sim
+device/tests/sweep

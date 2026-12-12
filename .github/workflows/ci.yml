@@ -1,0 +1,59 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  backend:
+    name: Backend tests (Python ${{ matrix.python }}, ${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ["3.10", "3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Install packages
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r backend/requirements.txt -r backend/requirements-optional.txt
+      - name: Compile every Python file
+        run: python -m compileall -q backend scripts tests
+      - name: Run tests
+        working-directory: backend
+        run: python -m pytest -q
+
+  firmware-logic:
+    name: Seat logic tests and simulations (g++)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Unit checks
+        working-directory: device/tests
+        run: |
+          g++ -std=c++17 -O1 -Wall -I../seatsaver_cam test_seat_logic.cpp -o t && ./t
+          g++ -std=c++17 -O1 -Wall -I../seatsaver_cam test_detlog.cpp -o d && ./d
+      - name: Scenario simulation matches the saved results
+        working-directory: device/tests
+        run: |
+          g++ -std=c++17 -O2 -I../seatsaver_cam sim_scenarios.cpp -o sim
+          ./sim > /tmp/sim.json
+          python3 -c "import json,sys; a=json.load(open('/tmp/sim.json')); b=json.load(open('../../tests/sim_results.json')); sys.exit(0 if a==b else 1)"
+      - name: Tuning sweep builds and runs
+        working-directory: device/tests
+        run: g++ -std=c++17 -O2 -I../seatsaver_cam sim_sweep.cpp -o sweep && ./sweep > /dev/null
+
+  website:
+    name: Website syntax check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "22"
+      - run: node --check website/app.js && node --check website/sw.js

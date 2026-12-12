@@ -1,0 +1,50 @@
+{
+  "phones": 60,
+  "customers": 20,
+  "seconds": 60,
+  "requests": {
+    "availability": {
+      "n": 942,
+      "p50_ms": 7.4,
+      "p95_ms": 24.6,
+      "max_ms": 103.3
+    },
+    "checkin": {
+      "n": 942,
+      "p50_ms": 5.8,
+      "p95_ms": 23.0,
+      "max_ms": 264.4
+    },
+    "device_state": {
+      "n": 271,
+      "p50_ms": 15.7,
+      "p95_ms": 24.5,
+      "max_ms": 235.0
+    },
+    "leave": {
+      "n": 173,
+      "p50_ms": 16.3,
+      "p95_ms": 27.5,
+      "max_ms": 42.2
+    },
+    "me": {
+      "n": 942,
+      "p50_ms": 5.5,
+      "p95_ms": 18.1,
+      "max_ms": 102.6
+    },
+    "tables": {
+      "n": 942,
+      "p50_ms": 7.5,
+      "p95_ms": 23.0,
+      "max_ms": 105.5
+    }
+  },
+  "errors": 0,
+  "error_samples": [],
+  "sse_delivery": {
+    "n": 12180,
+    "p50_ms": 12.2,
+    "p95_ms": 20.4
+  }
+}
